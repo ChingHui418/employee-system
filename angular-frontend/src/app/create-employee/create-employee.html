@@ -1,0 +1,25 @@
+<div class="col-md-6 offset-md-3">
+<h3> Create Employee </h3>
+<form (ngSubmit)="onSubmit()">
+
+    <div class="mb-3">
+        <label class="form-group"> First Name </label>
+        <input type="text" class="form-control" id="firstName"
+            [(ngModel)]="employee.firstName" name="firstName" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-group"> Last Name </label>
+        <input type="text" class="form-control" id="lastName"
+            [(ngModel)]="employee.lastName" name="lastName" />
+    </div>
+    
+    <div class="mb-3">
+        <label class="form-group"> Email Id </label>
+        <input type="text" class="form-control" id="emailId"
+            [(ngModel)]="employee.emailId" name="emailId" />
+    </div>
+    
+    <button class="btn btn-success" type="submit"> Submit </button>
+</form>
+</div>
